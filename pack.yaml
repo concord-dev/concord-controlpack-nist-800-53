@@ -1,0 +1,27 @@
+apiVersion: concord.dev/v1
+kind: ControlPack
+metadata:
+  id: nist-800-53
+  name: nist-800-53
+  version: v0.1.0
+  framework_label: NIST 800-53
+spec:
+  controls:
+    - NIST-800-53-AC-2
+    - NIST-800-53-AU-2
+    - NIST-800-53-CA-7
+    - NIST-800-53-CM-2
+    - NIST-800-53-CP-2
+    - NIST-800-53-IA-2
+    - NIST-800-53-IA-5
+    - NIST-800-53-RA-3
+    - NIST-800-53-RA-5
+    - NIST-800-53-SC-28
+    - NIST-800-53-SI-7
+  evidence_sources:
+    - source: aws
+      version: ">=v0.1.0,<v1.0.0"
+    - source: github
+      version: ">=v0.1.0,<v1.0.0"
+    - source: okta
+      version: ">=v0.1.0,<v1.0.0"
