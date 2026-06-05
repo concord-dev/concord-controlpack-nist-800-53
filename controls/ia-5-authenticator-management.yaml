@@ -31,12 +31,12 @@ spec:
     - id: password_policy
       source: aws
       type: iam_password_policy
-      fixture: ../cis-aws/tests/fixtures/iam-password-policy-pass.json
+      fixture: ../tests/fixtures/iam-password-policy-pass.json
 
   policy:
     engine: rego
     package: concord.cis_aws.iam_password_policy
-    file: ../cis-aws/policies/iam_password_policy.rego
+    file: ../policies/iam_password_policy.rego
 
   mappings:
     nist_800_53:

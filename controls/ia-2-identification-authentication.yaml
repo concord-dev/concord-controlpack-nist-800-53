@@ -31,14 +31,14 @@ spec:
     - id: okta_users
       source: okta
       type: users_mfa
-      fixture: ../soc2/tests/fixtures/cc6.1-okta-pass.json
+      fixture: ../tests/fixtures/cc6.1-okta-pass.json
       params:
         org_url: ${env.OKTA_ORG_URL}
 
   policy:
     engine: rego
     package: concord.soc2.cc6_1
-    file: ../soc2/policies/cc6_1.rego
+    file: ../policies/cc6_1.rego
 
   mappings:
     nist_800_53:

@@ -32,14 +32,14 @@ spec:
     - id: access_reviews
       source: github
       type: file_glob
-      fixture: ../soc2/tests/fixtures/cc6.2-reviews-pass.json
+      fixture: ../tests/fixtures/cc6.2-reviews-pass.json
       params:
         repo: ${env.CONCORD_REPO}
 
   policy:
     engine: rego
     package: concord.soc2.cc6_2
-    file: ../soc2/policies/cc6_2.rego
+    file: ../policies/cc6_2.rego
 
   mappings:
     nist_800_53:

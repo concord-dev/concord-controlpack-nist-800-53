@@ -32,14 +32,14 @@ spec:
     - id: branch_protection
       source: github
       type: branch_protection
-      fixture: ../soc2/tests/fixtures/cc8.1-pass.json
+      fixture: ../tests/fixtures/cc8.1-pass.json
       params:
         repo: ${env.CONCORD_REPO}
 
   policy:
     engine: rego
     package: concord.soc2.cc8_1
-    file: ../soc2/policies/cc8_1.rego
+    file: ../policies/cc8_1.rego
 
   mappings:
     nist_800_53:

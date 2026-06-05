@@ -29,14 +29,14 @@ spec:
     - id: ir_runbooks
       source: github
       type: file_glob
-      fixture: ../soc2/tests/fixtures/cc7.2-runbook-pass.json
+      fixture: ../tests/fixtures/cc7.2-runbook-pass.json
       params:
         repo: ${env.CONCORD_REPO}
 
   policy:
     engine: rego
     package: concord.soc2.cc7_2
-    file: ../soc2/policies/cc7_2.rego
+    file: ../policies/cc7_2.rego
 
   mappings:
     nist_800_53:

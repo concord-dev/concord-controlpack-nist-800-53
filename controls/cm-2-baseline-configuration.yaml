@@ -31,14 +31,14 @@ spec:
     - id: control_register
       source: github
       type: file_glob
-      fixture: ../soc2/tests/fixtures/cc5.1-register-pass.json
+      fixture: ../tests/fixtures/cc5.1-register-pass.json
       params:
         repo: ${env.CONCORD_REPO}
 
   policy:
     engine: rego
     package: concord.soc2.cc5_1
-    file: ../soc2/policies/cc5_1.rego
+    file: ../policies/cc5_1.rego
 
   mappings:
     nist_800_53:

@@ -3,8 +3,22 @@ kind: ControlPack
 metadata:
   id: nist-800-53
   name: nist-800-53
-  version: v0.1.0
+  version: v0.2.0
   framework_label: NIST 800-53
+  attribution:
+    sources:
+      - name: concord-dev/concord-controlpack-soc2
+        url: https://github.com/concord-dev/concord-controlpack-soc2
+        license: Apache-2.0
+        notes: |
+          AC-2, CA-7, CM-2, CP-2, IA-2, RA-3, RA-5, SI-7 each vendor a
+          Rego policy + fixture pair from this pack's SOC 2 controls.
+          One ceremony, one piece of evidence, two frameworks satisfied —
+          the SOC 2 / NIST 800-53 crosswalk dividend.
+      - name: concord-dev/concord-controlpack-cis-aws
+        url: https://github.com/concord-dev/concord-controlpack-cis-aws
+        license: Apache-2.0
+        notes: AU-2, IA-5, SC-28 vendor Rego + fixture from this pack's CIS AWS controls.
 spec:
   controls:
     - NIST-800-53-AC-2

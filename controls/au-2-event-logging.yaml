@@ -32,12 +32,12 @@ spec:
     - id: cloudtrail
       source: aws
       type: cloudtrail_trails
-      fixture: ../cis-aws/tests/fixtures/cloudtrail-pass.json
+      fixture: ../tests/fixtures/cloudtrail-pass.json
 
   policy:
     engine: rego
     package: concord.cis_aws.cloudtrail_multi_region
-    file: ../cis-aws/policies/cloudtrail.rego
+    file: ../policies/cloudtrail.rego
 
   mappings:
     nist_800_53:

@@ -29,14 +29,14 @@ spec:
     - id: monitoring_strategy
       source: github
       type: file_glob
-      fixture: ../soc2/tests/fixtures/cc4.1-monitoring-pass.json
+      fixture: ../tests/fixtures/cc4.1-monitoring-pass.json
       params:
         repo: ${env.CONCORD_REPO}
 
   policy:
     engine: rego
     package: concord.soc2.cc4_1
-    file: ../soc2/policies/cc4_1.rego
+    file: ../policies/cc4_1.rego
 
   mappings:
     nist_800_53:

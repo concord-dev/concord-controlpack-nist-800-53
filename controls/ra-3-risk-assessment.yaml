@@ -30,14 +30,14 @@ spec:
     - id: risk_process
       source: github
       type: file_glob
-      fixture: ../soc2/tests/fixtures/cc3.1-process-pass.json
+      fixture: ../tests/fixtures/cc3.1-process-pass.json
       params:
         repo: ${env.CONCORD_REPO}
 
   policy:
     engine: rego
     package: concord.soc2.cc3_1
-    file: ../soc2/policies/cc3_1.rego
+    file: ../policies/cc3_1.rego
 
   mappings:
     nist_800_53:

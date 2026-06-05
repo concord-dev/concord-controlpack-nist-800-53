@@ -30,14 +30,14 @@ spec:
     - id: s3_buckets
       source: aws
       type: s3_bucket_encryption
-      fixture: ../cis-aws/tests/fixtures/s3-pass.json
+      fixture: ../tests/fixtures/s3-pass.json
       params:
         region: ${env.AWS_REGION}
 
   policy:
     engine: rego
     package: concord.cis_aws.s3_encryption
-    file: ../cis-aws/policies/s3_encryption.rego
+    file: ../policies/s3_encryption.rego
 
   mappings:
     nist_800_53:
