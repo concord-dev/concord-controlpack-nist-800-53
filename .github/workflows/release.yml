@@ -28,7 +28,12 @@ jobs:
           cosign-release: v2.4.0
 
       - name: Pack contents
-        run: tar -czf controlpack.tar.gz pack.yaml controls policies tests
+        run: |
+          set -euo pipefail
+          paths="pack.yaml controls"
+          [ -d policies ] && paths="$paths policies"
+          [ -d tests ] && paths="$paths tests"
+          tar -czf controlpack.tar.gz $paths
 
       - name: Login to ghcr.io
         run: echo "${{ secrets.GITHUB_TOKEN }}" | oras login -u ${{ github.actor }} --password-stdin "${REGISTRY}"
