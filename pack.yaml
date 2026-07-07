@@ -3,7 +3,7 @@ kind: ControlPack
 metadata:
   id: nist-800-53
   name: nist-800-53
-  version: v0.2.0
+  version: v0.2.1
   framework_label: NIST 800-53
   attribution:
     sources:
