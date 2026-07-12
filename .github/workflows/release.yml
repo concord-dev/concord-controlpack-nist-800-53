@@ -42,6 +42,8 @@ jobs:
           paths="pack.yaml controls"
           [ -d policies ] && paths="$paths policies"
           [ -d tests ] && paths="$paths tests"
+          [ -d docs ] && paths="$paths docs"
+          [ -d evidence-types ] && paths="$paths evidence-types"
           tar -czf controlpack.tar.gz $paths
 
       - name: Login to ghcr.io
